@@ -51,3 +51,10 @@ The objective is to practice Python programming, data handling, calculations, va
 **Kishan Kumar Y**
 
 GitHub: https://github.com/Kishankumar-0231
+## Project Screenshots
+
+### Python Program Output
+![Python Output](student_analyzer_output.png)
+
+### Excel Performance Report
+![Excel Report](student_marks_excel.png)
